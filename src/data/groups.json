@@ -1,0 +1,74 @@
+{
+  "A": [
+    { "name": "Mexico", "flag": "🇲🇽" },
+    { "name": "South Korea", "flag": "🇰🇷" },
+    { "name": "South Africa", "flag": "🇿🇦" },
+    { "name": "Czechia", "flag": "🇨🇿" }
+  ],
+  "B": [
+    { "name": "Canada", "flag": "🇨🇦" },
+    { "name": "Switzerland", "flag": "🇨🇭" },
+    { "name": "Qatar", "flag": "🇶🇦" },
+    { "name": "Bosnia & Herzegovina", "flag": "🇧🇦" }
+  ],
+  "C": [
+    { "name": "Brazil", "flag": "🇧🇷" },
+    { "name": "Morocco", "flag": "🇲🇦" },
+    { "name": "Scotland", "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿" },
+    { "name": "Haiti", "flag": "🇭🇹" }
+  ],
+  "D": [
+    { "name": "USA", "flag": "🇺🇸" },
+    { "name": "Paraguay", "flag": "🇵🇾" },
+    { "name": "Australia", "flag": "🇦🇺" },
+    { "name": "Türkiye", "flag": "🇹🇷" }
+  ],
+  "E": [
+    { "name": "Germany", "flag": "🇩🇪" },
+    { "name": "Ivory Coast", "flag": "🇨🇮" },
+    { "name": "Ecuador", "flag": "🇪🇨" },
+    { "name": "Curaçao", "flag": "🇨🇼" }
+  ],
+  "F": [
+    { "name": "Netherlands", "flag": "🇳🇱" },
+    { "name": "Japan", "flag": "🇯🇵" },
+    { "name": "Tunisia", "flag": "🇹🇳" },
+    { "name": "Sweden", "flag": "🇸🇪" }
+  ],
+  "G": [
+    { "name": "Belgium", "flag": "🇧🇪" },
+    { "name": "Egypt", "flag": "🇪🇬" },
+    { "name": "Iran", "flag": "🇮🇷" },
+    { "name": "New Zealand", "flag": "🇳🇿" }
+  ],
+  "H": [
+    { "name": "Spain", "flag": "🇪🇸" },
+    { "name": "Saudi Arabia", "flag": "🇸🇦" },
+    { "name": "Uruguay", "flag": "🇺🇾" },
+    { "name": "Cape Verde", "flag": "🇨🇻" }
+  ],
+  "I": [
+    { "name": "France", "flag": "🇫🇷" },
+    { "name": "Senegal", "flag": "🇸🇳" },
+    { "name": "Norway", "flag": "🇳🇴" },
+    { "name": "Iraq", "flag": "🇮🇶" }
+  ],
+  "J": [
+    { "name": "Argentina", "flag": "🇦🇷" },
+    { "name": "Algeria", "flag": "🇩🇿" },
+    { "name": "Austria", "flag": "🇦🇹" },
+    { "name": "Jordan", "flag": "🇯🇴" }
+  ],
+  "K": [
+    { "name": "Portugal", "flag": "🇵🇹" },
+    { "name": "Uzbekistan", "flag": "🇺🇿" },
+    { "name": "Colombia", "flag": "🇨🇴" },
+    { "name": "DR Congo", "flag": "🇨🇩" }
+  ],
+  "L": [
+    { "name": "England", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿" },
+    { "name": "Croatia", "flag": "🇭🇷" },
+    { "name": "Panama", "flag": "🇵🇦" },
+    { "name": "Ghana", "flag": "🇬🇭" }
+  ]
+}

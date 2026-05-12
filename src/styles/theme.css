@@ -1,0 +1,62 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Gol Hub 1970 Carnival Palette */
+  --forest-green: #1A3D2B;
+  --cream: #F5EDD6;
+  --gold: #F5A623;
+  --terracotta: #C0522A;
+  --off-white: #FAF5E9;
+  --espresso: #1C1008;
+  --lime: #72C442;
+  --tan: #D4C4A0;
+
+  /* Mapped to Tailwind theme system */
+  --font-size: 16px;
+  --background: #1A3D2B;
+  --foreground: #FAF5E9;
+  --card: #F5EDD6;
+  --card-foreground: #1C1008;
+  --popover: #F5EDD6;
+  --popover-foreground: #1C1008;
+  --primary: #F5A623;
+  --primary-foreground: #1C1008;
+  --secondary: #C0522A;
+  --secondary-foreground: #FAF5E9;
+  --muted: #D4C4A0;
+  --muted-foreground: #1C1008;
+  --accent: #F5A623;
+  --accent-foreground: #1C1008;
+  --destructive: #C0522A;
+  --destructive-foreground: #FAF5E9;
+  --border: #D4C4A0;
+  --input: transparent;
+  --input-background: #F5EDD6;
+  --switch-background: #D4C4A0;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #F5A623;
+  --radius: 0.75rem;
+  --live-indicator: #72C442;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}

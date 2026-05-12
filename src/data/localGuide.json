@@ -1,0 +1,1352 @@
+{
+  "new-york": {
+    "name": "New York / New Jersey",
+    "state": "NY/NJ",
+    "slug": "new-york",
+    "isHostCity": true,
+    "hostVenue": "MetLife Stadium",
+    "hostVenueAddress": "1 MetLife Stadium Dr, East Rutherford, NJ 07073",
+    "hostMatches": ["match_006", "match_017", "match_043", "match_056", "match_067", "match_078", "match_091", "match_104"],
+    "fanZones": [
+      {
+        "id": "fz-nyc-1",
+        "name": "FIFA Fan Festival — Times Square",
+        "address": "Times Square, Manhattan, NY 10036",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Times+Square+New+York+NY"
+      },
+      {
+        "id": "fz-nyc-2",
+        "name": "Pier 17 Rooftop Fan Zone",
+        "address": "89 South St, New York, NY 10038",
+        "hours": "Match days only, 2 hrs before kickoff",
+        "googleMapsUrl": "https://maps.google.com/?q=Pier+17+South+Street+Seaport+New+York"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-nyc-1",
+        "name": "Smithfield Hall",
+        "neighborhood": "Midtown Manhattan",
+        "address": "138 W 25th St, New York, NY 10001",
+        "vibe": ["Bar", "Soccer-focused"],
+        "teamsSupported": ["🏴󠁧󠁢󠁥󠁮󠁧󠁿", "🇮🇪"],
+        "googleMapsUrl": "https://maps.google.com/?q=Smithfield+Hall+138+W+25th+St+New+York"
+      },
+      {
+        "id": "v-nyc-2",
+        "name": "Mad River Bar & Grille",
+        "neighborhood": "Upper East Side",
+        "address": "1442 3rd Ave, New York, NY 10028",
+        "vibe": ["Bar", "Outdoor patio"],
+        "teamsSupported": ["🇺🇸", "🇧🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=Mad+River+Bar+1442+3rd+Ave+New+York"
+      },
+      {
+        "id": "v-nyc-3",
+        "name": "Banter Brooklyn",
+        "neighborhood": "Williamsburg",
+        "address": "132 N 4th St, Brooklyn, NY 11249",
+        "vibe": ["Bar", "Rooftop"],
+        "teamsSupported": ["🇺🇸", "🇦🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=Banter+Bar+132+N+4th+St+Brooklyn"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-nyc-1",
+        "name": "NYC World Cup Opening Week Festival",
+        "date": "2026-06-11",
+        "location": "Governors Island, New York, NY",
+        "url": "https://govisland.com"
+      },
+      {
+        "id": "ev-nyc-2",
+        "name": "World Cup Final Watch Party",
+        "date": "2026-07-19",
+        "location": "Bryant Park, New York, NY"
+      }
+    ]
+  },
+
+  "los-angeles": {
+    "name": "Los Angeles",
+    "state": "CA",
+    "slug": "los-angeles",
+    "isHostCity": true,
+    "hostVenue": "SoFi Stadium",
+    "hostVenueAddress": "1001 Stadium Dr, Inglewood, CA 90301",
+    "hostMatches": ["match_004", "match_016", "match_026", "match_038", "match_059", "match_073", "match_083", "match_098"],
+    "fanZones": [
+      {
+        "id": "fz-la-1",
+        "name": "FIFA Fan Festival — Grand Park",
+        "address": "200 N Grand Ave, Los Angeles, CA 90012",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Grand+Park+Los+Angeles+CA"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-la-1",
+        "name": "Que Sera",
+        "neighborhood": "Long Beach",
+        "address": "1923 E 7th St, Long Beach, CA 90813",
+        "vibe": ["Bar", "Soccer-focused", "Outdoor"],
+        "teamsSupported": ["🇲🇽", "🇺🇸", "🇦🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=Que+Sera+1923+E+7th+St+Long+Beach"
+      },
+      {
+        "id": "v-la-2",
+        "name": "The Short Stop",
+        "neighborhood": "Echo Park",
+        "address": "1455 Sunset Blvd, Los Angeles, CA 90026",
+        "vibe": ["Bar", "Rooftop"],
+        "teamsSupported": ["🇺🇸", "🇧🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Short+Stop+1455+Sunset+Blvd+Los+Angeles"
+      },
+      {
+        "id": "v-la-3",
+        "name": "La Cita Bar",
+        "neighborhood": "Downtown LA",
+        "address": "336 Hill St, Los Angeles, CA 90013",
+        "vibe": ["Bar", "Latin vibes"],
+        "teamsSupported": ["🇲🇽", "🇨🇴", "🇦🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=La+Cita+Bar+336+Hill+St+Los+Angeles"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-la-1",
+        "name": "LA World Cup Kickoff Block Party",
+        "date": "2026-06-12",
+        "location": "LA Live, 800 W Olympic Blvd, Los Angeles, CA 90015"
+      },
+      {
+        "id": "ev-la-2",
+        "name": "Futbol Cultura Streetfest",
+        "date": "2026-06-20",
+        "location": "Grand Park, Los Angeles, CA 90012"
+      }
+    ]
+  },
+
+  "dallas": {
+    "name": "Dallas",
+    "state": "TX",
+    "slug": "dallas",
+    "isHostCity": true,
+    "hostVenue": "AT&T Stadium",
+    "hostVenueAddress": "1 AT&T Way, Arlington, TX 76011",
+    "hostMatches": ["match_010", "match_022", "match_041", "match_057", "match_072", "match_077", "match_086", "match_093", "match_101"],
+    "fanZones": [
+      {
+        "id": "fz-dal-1",
+        "name": "FIFA Fan Festival — AT&T Discovery District",
+        "address": "208 S Akard St, Dallas, TX 75202",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=AT%26T+Discovery+District+Dallas+TX"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-dal-1",
+        "name": "The Nodding Donkey",
+        "neighborhood": "Uptown Dallas",
+        "address": "2410 Cedar Springs Rd, Dallas, TX 75201",
+        "vibe": ["Bar", "Soccer-focused", "Multiple screens"],
+        "teamsSupported": ["🏴󠁧󠁢󠁥󠁮󠁧󠁿", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Nodding+Donkey+2410+Cedar+Springs+Dallas"
+      },
+      {
+        "id": "v-dal-2",
+        "name": "Peticolas Brewing Co.",
+        "neighborhood": "Design District",
+        "address": "2026 Farrington St, Dallas, TX 75207",
+        "vibe": ["Brewery", "Outdoor patio"],
+        "teamsSupported": ["🇺🇸", "🇲🇽"],
+        "googleMapsUrl": "https://maps.google.com/?q=Peticolas+Brewing+2026+Farrington+St+Dallas"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-dal-1",
+        "name": "Copa en Dallas Fan Fiesta",
+        "date": "2026-06-14",
+        "location": "Klyde Warren Park, Dallas, TX 75201"
+      },
+      {
+        "id": "ev-dal-2",
+        "name": "Semifinal Watch Party",
+        "date": "2026-07-14",
+        "location": "AT&T Discovery District, Dallas, TX"
+      }
+    ]
+  },
+
+  "san-francisco": {
+    "name": "San Francisco Bay Area",
+    "state": "CA",
+    "slug": "san-francisco",
+    "isHostCity": true,
+    "hostVenue": "Levi's Stadium",
+    "hostVenueAddress": "4900 Marie P DeBartolo Way, Santa Clara, CA 95054",
+    "hostMatches": ["match_005", "match_020", "match_032", "match_044", "match_060", "match_082"],
+    "fanZones": [
+      {
+        "id": "fz-sf-1",
+        "name": "FIFA Fan Festival — Civic Center Plaza",
+        "address": "1 Dr Carlton B Goodlett Pl, San Francisco, CA 94102",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Civic+Center+Plaza+San+Francisco+CA"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-sf-1",
+        "name": "Maggie McGarry's",
+        "neighborhood": "North Beach",
+        "address": "1353 Grant Ave, San Francisco, CA 94133",
+        "vibe": ["Irish Pub", "Soccer-focused"],
+        "teamsSupported": ["🇮🇪", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Maggie+McGarry+1353+Grant+Ave+San+Francisco"
+      },
+      {
+        "id": "v-sf-2",
+        "name": "The Dovre Club",
+        "neighborhood": "Mission District",
+        "address": "1498 Valencia St, San Francisco, CA 94110",
+        "vibe": ["Bar", "Neighborhood vibe"],
+        "teamsSupported": ["🇳🇴", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Dovre+Club+1498+Valencia+St+San+Francisco"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-sf-1",
+        "name": "Bay Area World Cup Block Party",
+        "date": "2026-06-15",
+        "location": "Justin Herman Plaza, San Francisco, CA 94111"
+      }
+    ]
+  },
+
+  "miami": {
+    "name": "Miami",
+    "state": "FL",
+    "slug": "miami",
+    "isHostCity": true,
+    "hostVenue": "Hard Rock Stadium",
+    "hostVenueAddress": "347 Don Shula Dr, Miami Gardens, FL 33056",
+    "hostMatches": ["match_015", "match_039", "match_051", "match_069", "match_087", "match_099", "match_103"],
+    "fanZones": [
+      {
+        "id": "fz-mia-1",
+        "name": "FIFA Fan Festival — Bayfront Park",
+        "address": "301 Biscayne Blvd, Miami, FL 33132",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Bayfront+Park+Miami+FL"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-mia-1",
+        "name": "Ball & Chain",
+        "neighborhood": "Little Havana",
+        "address": "1513 SW 8th St, Miami, FL 33135",
+        "vibe": ["Bar", "Latin vibes", "Outdoor"],
+        "teamsSupported": ["🇨🇺", "🇦🇷", "🇧🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=Ball+and+Chain+1513+SW+8th+St+Miami"
+      },
+      {
+        "id": "v-mia-2",
+        "name": "Fado Irish Pub Miami",
+        "neighborhood": "Brickell",
+        "address": "900 S Miami Ave, Miami, FL 33130",
+        "vibe": ["Irish Pub", "Soccer-focused"],
+        "teamsSupported": ["🇮🇪", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Fado+Irish+Pub+900+S+Miami+Ave+Miami"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-mia-1",
+        "name": "Copa 2026 Miami Street Festival",
+        "date": "2026-06-13",
+        "location": "Calle Ocho, Little Havana, Miami, FL"
+      },
+      {
+        "id": "ev-mia-2",
+        "name": "3rd Place Match Watch Party",
+        "date": "2026-07-18",
+        "location": "Bayfront Park Amphitheater, Miami, FL"
+      }
+    ]
+  },
+
+  "atlanta": {
+    "name": "Atlanta",
+    "state": "GA",
+    "slug": "atlanta",
+    "isHostCity": true,
+    "hostVenue": "Mercedes-Benz Stadium",
+    "hostVenueAddress": "1 AMB Dr NW, Atlanta, GA 30313",
+    "hostMatches": ["match_013", "match_025", "match_037", "match_052", "match_070", "match_080", "match_095", "match_102"],
+    "fanZones": [
+      {
+        "id": "fz-atl-1",
+        "name": "FIFA Fan Festival — Centennial Olympic Park",
+        "address": "265 Park Ave W NW, Atlanta, GA 30313",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Centennial+Olympic+Park+Atlanta+GA"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-atl-1",
+        "name": "Fado Irish Pub Atlanta",
+        "neighborhood": "Buckhead",
+        "address": "273 Buckhead Ave NE, Atlanta, GA 30305",
+        "vibe": ["Irish Pub", "Soccer-focused"],
+        "teamsSupported": ["🇮🇪", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Fado+Irish+Pub+273+Buckhead+Ave+Atlanta"
+      },
+      {
+        "id": "v-atl-2",
+        "name": "The Righteous Room",
+        "neighborhood": "Ponce City Market",
+        "address": "1051 Ponce De Leon Ave NE, Atlanta, GA 30306",
+        "vibe": ["Bar", "Neighborhood vibe"],
+        "teamsSupported": ["🇺🇸", "🇧🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Righteous+Room+1051+Ponce+De+Leon+Atlanta"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-atl-1",
+        "name": "Atlanta World Cup Festival",
+        "date": "2026-06-14",
+        "location": "Centennial Olympic Park, Atlanta, GA"
+      }
+    ]
+  },
+
+  "seattle": {
+    "name": "Seattle",
+    "state": "WA",
+    "slug": "seattle",
+    "isHostCity": true,
+    "hostVenue": "Lumen Field",
+    "hostVenueAddress": "800 Occidental Ave S, Seattle, WA 98134",
+    "hostMatches": ["match_014", "match_029", "match_050", "match_065", "match_081", "match_094"],
+    "fanZones": [
+      {
+        "id": "fz-sea-1",
+        "name": "FIFA Fan Festival — Seattle Center",
+        "address": "305 Harrison St, Seattle, WA 98109",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Seattle+Center+305+Harrison+St+Seattle+WA"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-sea-1",
+        "name": "George & Dragon Pub",
+        "neighborhood": "Fremont",
+        "address": "206 N 36th St, Seattle, WA 98103",
+        "vibe": ["British Pub", "Soccer-focused"],
+        "teamsSupported": ["🏴󠁧󠁢󠁥󠁮󠁧󠁿", "🏴󠁧󠁢󠁳󠁣󠁴󠁿", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=George+and+Dragon+Pub+206+N+36th+St+Seattle"
+      },
+      {
+        "id": "v-sea-2",
+        "name": "Rhein Haus Seattle",
+        "neighborhood": "Capitol Hill",
+        "address": "912 12th Ave, Seattle, WA 98122",
+        "vibe": ["Beer Hall", "Multiple screens", "Outdoor"],
+        "teamsSupported": ["🇩🇪", "🇦🇹", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Rhein+Haus+912+12th+Ave+Seattle"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-sea-1",
+        "name": "Seattle World Cup Opener Block Party",
+        "date": "2026-06-16",
+        "location": "Occidental Square, Seattle, WA 98104"
+      }
+    ]
+  },
+
+  "boston": {
+    "name": "Boston",
+    "state": "MA",
+    "slug": "boston",
+    "isHostCity": true,
+    "hostVenue": "Gillette Stadium",
+    "hostVenueAddress": "1 Patriot Pl, Foxborough, MA 02035",
+    "hostMatches": ["match_007", "match_018", "match_030", "match_046", "match_061", "match_075", "match_097"],
+    "fanZones": [
+      {
+        "id": "fz-bos-1",
+        "name": "FIFA Fan Festival — City Hall Plaza",
+        "address": "1 City Hall Sq, Boston, MA 02201",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Boston+City+Hall+Plaza+Boston+MA"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-bos-1",
+        "name": "The Banshee",
+        "neighborhood": "Dorchester",
+        "address": "934 Dorchester Ave, Boston, MA 02125",
+        "vibe": ["Irish Pub", "Soccer-focused"],
+        "teamsSupported": ["🇮🇪", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Banshee+934+Dorchester+Ave+Boston"
+      },
+      {
+        "id": "v-bos-2",
+        "name": "Limelight Bar",
+        "neighborhood": "Kenmore Square",
+        "address": "204 Brighton Ave, Allston, MA 02134",
+        "vibe": ["Bar", "Young crowd"],
+        "teamsSupported": ["🇺🇸", "🇧🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=204+Brighton+Ave+Allston+MA"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-bos-1",
+        "name": "Quarterfinals Boston Watch Party",
+        "date": "2026-07-09",
+        "location": "City Hall Plaza, Boston, MA"
+      }
+    ]
+  },
+
+  "kansas-city": {
+    "name": "Kansas City",
+    "state": "MO",
+    "slug": "kansas-city",
+    "isHostCity": true,
+    "hostVenue": "Arrowhead Stadium",
+    "hostVenueAddress": "1 Arrowhead Dr, Kansas City, MO 64129",
+    "hostMatches": ["match_019", "match_035", "match_058", "match_071", "match_088", "match_100"],
+    "fanZones": [
+      {
+        "id": "fz-kc-1",
+        "name": "FIFA Fan Festival — Crown Center",
+        "address": "2450 Grand Blvd, Kansas City, MO 64108",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Crown+Center+2450+Grand+Blvd+Kansas+City+MO"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-kc-1",
+        "name": "The Belfry",
+        "neighborhood": "Westport",
+        "address": "4051 Pennsylvania Ave, Kansas City, MO 64111",
+        "vibe": ["Bar", "Soccer-focused"],
+        "teamsSupported": ["🇺🇸", "🏴󠁧󠁢󠁥󠁮󠁧󠁿"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Belfry+4051+Pennsylvania+Ave+Kansas+City"
+      },
+      {
+        "id": "v-kc-2",
+        "name": "Boulevardia Beer Garden",
+        "neighborhood": "West Bottoms",
+        "address": "2534 Madison Ave, Kansas City, MO 64108",
+        "vibe": ["Beer Garden", "Outdoor"],
+        "teamsSupported": ["🇺🇸", "🇲🇽"],
+        "googleMapsUrl": "https://maps.google.com/?q=West+Bottoms+Kansas+City+MO"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-kc-1",
+        "name": "KC World Cup Street Fair",
+        "date": "2026-06-18",
+        "location": "Power & Light District, Kansas City, MO"
+      }
+    ]
+  },
+
+  "philadelphia": {
+    "name": "Philadelphia",
+    "state": "PA",
+    "slug": "philadelphia",
+    "isHostCity": true,
+    "hostVenue": "Lincoln Financial Field",
+    "hostVenueAddress": "1 Lincoln Financial Field Way, Philadelphia, PA 19148",
+    "hostMatches": ["match_011", "match_031", "match_042", "match_055", "match_068", "match_090"],
+    "fanZones": [
+      {
+        "id": "fz-phi-1",
+        "name": "FIFA Fan Festival — Penn's Landing",
+        "address": "101 S Christopher Columbus Blvd, Philadelphia, PA 19106",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Penn%27s+Landing+Philadelphia+PA"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-phi-1",
+        "name": "Kildare's Irish Pub",
+        "neighborhood": "Old City",
+        "address": "60 W Uwchlan Ave, Exton, PA 19341",
+        "vibe": ["Irish Pub", "Soccer-focused"],
+        "teamsSupported": ["🇮🇪", "🇺🇸", "🏴󠁧󠁢󠁥󠁮󠁧󠁿"],
+        "googleMapsUrl": "https://maps.google.com/?q=Kildare%27s+Irish+Pub+Philadelphia+PA"
+      },
+      {
+        "id": "v-phi-2",
+        "name": "McGillin's Olde Ale House",
+        "neighborhood": "Midtown Village",
+        "address": "1310 Drury St, Philadelphia, PA 19107",
+        "vibe": ["Historic pub", "Cozy"],
+        "teamsSupported": ["🇺🇸", "🇮🇪"],
+        "googleMapsUrl": "https://maps.google.com/?q=McGillin%27s+Olde+Ale+House+Philadelphia"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-phi-1",
+        "name": "Philly World Cup Block Party",
+        "date": "2026-06-15",
+        "location": "Penn's Landing, Philadelphia, PA"
+      }
+    ]
+  },
+
+  "houston": {
+    "name": "Houston",
+    "state": "TX",
+    "slug": "houston",
+    "isHostCity": true,
+    "hostVenue": "NRG Stadium",
+    "hostVenueAddress": "1 NRG Pkwy, Houston, TX 77054",
+    "hostMatches": ["match_009", "match_021", "match_033", "match_045", "match_063", "match_074", "match_089"],
+    "fanZones": [
+      {
+        "id": "fz-hou-1",
+        "name": "FIFA Fan Festival — Discovery Green",
+        "address": "1500 McKinney St, Houston, TX 77010",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Discovery+Green+1500+McKinney+St+Houston"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-hou-1",
+        "name": "Under the Volcano",
+        "neighborhood": "Montrose",
+        "address": "2349 Bissonnet St, Houston, TX 77005",
+        "vibe": ["Bar", "Dive bar", "Soccer-focused"],
+        "teamsSupported": ["🇲🇽", "🇺🇸", "🇧🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=Under+the+Volcano+2349+Bissonnet+Houston"
+      },
+      {
+        "id": "v-hou-2",
+        "name": "Pitch 25 Beer Park",
+        "neighborhood": "EaDo",
+        "address": "2120 Walker St, Houston, TX 77003",
+        "vibe": ["Beer Garden", "Soccer pitch", "Outdoor"],
+        "teamsSupported": ["🇺🇸", "🇲🇽"],
+        "googleMapsUrl": "https://maps.google.com/?q=Pitch+25+Beer+Park+2120+Walker+St+Houston"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-hou-1",
+        "name": "Houston Copa 2026 Opening Night",
+        "date": "2026-06-12",
+        "location": "Discovery Green, Houston, TX"
+      }
+    ]
+  },
+
+  "vancouver": {
+    "name": "Vancouver",
+    "state": "BC, Canada",
+    "slug": "vancouver",
+    "isHostCity": true,
+    "hostVenue": "BC Place Stadium",
+    "hostVenueAddress": "777 Pacific Blvd, Vancouver, BC V6B 4Y8",
+    "hostMatches": ["match_008", "match_027", "match_040", "match_049", "match_066", "match_085", "match_096"],
+    "fanZones": [
+      {
+        "id": "fz-van-1",
+        "name": "FIFA Fan Festival — Jack Poole Plaza",
+        "address": "1055 Canada Pl, Vancouver, BC V6C 3L5",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Jack+Poole+Plaza+Vancouver+BC"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-van-1",
+        "name": "The Granville Room",
+        "neighborhood": "Entertainment District",
+        "address": "957 Granville St, Vancouver, BC V6Z 1L3",
+        "vibe": ["Bar", "Multiple screens"],
+        "teamsSupported": ["🇨🇦", "🇺🇸", "🏴󠁧󠁢󠁥󠁮󠁧󠁿"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Granville+Room+957+Granville+St+Vancouver"
+      },
+      {
+        "id": "v-van-2",
+        "name": "The Lamplighter Public House",
+        "neighborhood": "Gastown",
+        "address": "92 Water St, Vancouver, BC V6B 1A4",
+        "vibe": ["Pub", "Historic Gastown"],
+        "teamsSupported": ["🇨🇦", "🏴󠁧󠁢󠁥󠁮󠁧󠁿"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Lamplighter+92+Water+St+Vancouver"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-van-1",
+        "name": "Vancouver Soccer Celebration",
+        "date": "2026-06-13",
+        "location": "Jack Poole Plaza, Vancouver, BC"
+      }
+    ]
+  },
+
+  "toronto": {
+    "name": "Toronto",
+    "state": "ON, Canada",
+    "slug": "toronto",
+    "isHostCity": true,
+    "hostVenue": "BMO Field",
+    "hostVenueAddress": "170 Princes' Blvd, Toronto, ON M6K 3C3",
+    "hostMatches": ["match_003", "match_023", "match_034", "match_047", "match_062", "match_084"],
+    "fanZones": [
+      {
+        "id": "fz-tor-1",
+        "name": "FIFA Fan Festival — Nathan Phillips Square",
+        "address": "100 Queen St W, Toronto, ON M5H 2N2",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Nathan+Phillips+Square+Toronto+ON"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-tor-1",
+        "name": "Brazen Head Irish Pub",
+        "neighborhood": "Entertainment District",
+        "address": "165 Front St E, Toronto, ON M5A 1E8",
+        "vibe": ["Irish Pub", "Soccer-focused"],
+        "teamsSupported": ["🇮🇪", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "🇨🇦"],
+        "googleMapsUrl": "https://maps.google.com/?q=Brazen+Head+Irish+Pub+165+Front+St+E+Toronto"
+      },
+      {
+        "id": "v-tor-2",
+        "name": "Amsterdam BrewHouse",
+        "neighborhood": "Harbourfront",
+        "address": "245 Queens Quay W, Toronto, ON M5J 2K9",
+        "vibe": ["Brewery", "Outdoor patio", "Waterfront"],
+        "teamsSupported": ["🇨🇦", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Amsterdam+BrewHouse+245+Queens+Quay+W+Toronto"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-tor-1",
+        "name": "Toronto World Cup Kick-Off Festival",
+        "date": "2026-06-13",
+        "location": "Nathan Phillips Square, Toronto, ON"
+      }
+    ]
+  },
+
+  "mexico-city": {
+    "name": "Mexico City",
+    "state": "CDMX, Mexico",
+    "slug": "mexico-city",
+    "isHostCity": true,
+    "hostVenue": "Estadio Azteca",
+    "hostVenueAddress": "Calz. de Tlalpan 3465, Santa Úrsula Coapa, 04650 CDMX",
+    "hostMatches": ["match_001", "match_024", "match_053", "match_079", "match_092"],
+    "fanZones": [
+      {
+        "id": "fz-mex-1",
+        "name": "FIFA Fan Festival — Zócalo",
+        "address": "Plaza de la Constitución s/n, Centro Histórico, CDMX",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Zocalo+Mexico+City+CDMX"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-mex-1",
+        "name": "Estadio Azteca Sports Bar",
+        "neighborhood": "Coyoacán",
+        "address": "Av. Universidad 1800, Col del Valle, CDMX",
+        "vibe": ["Bar", "Soccer-focused"],
+        "teamsSupported": ["🇲🇽", "🇦🇷", "🇧🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=Coyoacan+Mexico+City"
+      },
+      {
+        "id": "v-mex-2",
+        "name": "Bar Milán",
+        "neighborhood": "Colonia Juárez",
+        "address": "Calle Milán 18, Col. Juárez, CDMX",
+        "vibe": ["Classic bar", "Historic"],
+        "teamsSupported": ["🇲🇽"],
+        "googleMapsUrl": "https://maps.google.com/?q=Bar+Milan+Calle+Milan+18+CDMX"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-mex-1",
+        "name": "Fiesta del Balón — Opening Day",
+        "date": "2026-06-11",
+        "location": "Zócalo, Mexico City, CDMX"
+      }
+    ]
+  },
+
+  "guadalajara": {
+    "name": "Guadalajara",
+    "state": "Jalisco, Mexico",
+    "slug": "guadalajara",
+    "isHostCity": true,
+    "hostVenue": "Estadio Akron",
+    "hostVenueAddress": "Av. de las Rosas 2727, Zapopan, Jalisco 45070",
+    "hostMatches": ["match_002", "match_028", "match_048", "match_064"],
+    "fanZones": [
+      {
+        "id": "fz-gdl-1",
+        "name": "FIFA Fan Festival — Plaza Tapatía",
+        "address": "Plaza Tapatía s/n, Guadalajara, Jalisco",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Plaza+Tapatia+Guadalajara+Jalisco"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-gdl-1",
+        "name": "La Fuente Bar",
+        "neighborhood": "Centro Histórico",
+        "address": "Pino Suárez 78, Centro Histórico, Guadalajara",
+        "vibe": ["Classic cantina", "Soccer-focused"],
+        "teamsSupported": ["🇲🇽"],
+        "googleMapsUrl": "https://maps.google.com/?q=La+Fuente+Bar+Guadalajara+Jalisco"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-gdl-1",
+        "name": "Festival de Fútbol Guadalajara",
+        "date": "2026-06-12",
+        "location": "Parque Agua Azul, Guadalajara, Jalisco"
+      }
+    ]
+  },
+
+  "monterrey": {
+    "name": "Monterrey",
+    "state": "Nuevo León, Mexico",
+    "slug": "monterrey",
+    "isHostCity": true,
+    "hostVenue": "Estadio BBVA",
+    "hostVenueAddress": "Av. Pablo Livas 2011, La Pastora, Guadalupe, NL 67140",
+    "hostMatches": ["match_012", "match_036", "match_054", "match_076"],
+    "fanZones": [
+      {
+        "id": "fz-mty-1",
+        "name": "FIFA Fan Festival — Parque Fundidora",
+        "address": "Av. Fundidora 501, Obrera, Monterrey, NL 64010",
+        "hours": "Daily 10:00 AM – Midnight (match days)",
+        "googleMapsUrl": "https://maps.google.com/?q=Parque+Fundidora+Monterrey+NL"
+      }
+    ],
+    "venues": [
+      {
+        "id": "v-mty-1",
+        "name": "Barrio Antiguo Cantina",
+        "neighborhood": "Barrio Antiguo",
+        "address": "Calle Morelos 1000, Barrio Antiguo, Monterrey, NL",
+        "vibe": ["Cantina", "Soccer-focused", "Historic district"],
+        "teamsSupported": ["🇲🇽", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Barrio+Antiguo+Monterrey+NL"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-mty-1",
+        "name": "Noche del Fútbol — Fundidora",
+        "date": "2026-06-14",
+        "location": "Parque Fundidora, Monterrey, NL"
+      }
+    ]
+  },
+
+  "chicago": {
+    "name": "Chicago",
+    "state": "IL",
+    "slug": "chicago",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-chi-1",
+        "name": "Fado Irish Pub Chicago",
+        "neighborhood": "Wrigleyville",
+        "address": "100 W Grand Ave, Chicago, IL 60654",
+        "vibe": ["Irish Pub", "Soccer-focused", "Multiple screens"],
+        "teamsSupported": ["🇮🇪", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Fado+Irish+Pub+100+W+Grand+Ave+Chicago"
+      },
+      {
+        "id": "v-chi-2",
+        "name": "Nisei Lounge",
+        "neighborhood": "Wrigleyville",
+        "address": "3439 N Sheffield Ave, Chicago, IL 60657",
+        "vibe": ["Dive bar", "Neighborhood vibe"],
+        "teamsSupported": ["🇺🇸", "🇧🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=Nisei+Lounge+3439+N+Sheffield+Ave+Chicago"
+      },
+      {
+        "id": "v-chi-3",
+        "name": "Chicago Athletic Association",
+        "neighborhood": "The Loop",
+        "address": "12 S Michigan Ave, Chicago, IL 60603",
+        "vibe": ["Rooftop", "Upscale"],
+        "teamsSupported": ["🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Chicago+Athletic+Association+12+S+Michigan+Ave"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-chi-1",
+        "name": "Chicago World Cup Watch Party Series",
+        "date": "2026-06-14",
+        "location": "Millennium Park, Chicago, IL 60601"
+      }
+    ]
+  },
+
+  "phoenix": {
+    "name": "Phoenix / Scottsdale",
+    "state": "AZ",
+    "slug": "phoenix",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-phx-1",
+        "name": "Culinary Dropout",
+        "neighborhood": "Scottsdale",
+        "address": "7135 E Camelback Rd, Scottsdale, AZ 85251",
+        "vibe": ["Bar", "Outdoor patio", "Multiple screens"],
+        "teamsSupported": ["🇺🇸", "🇲🇽"],
+        "googleMapsUrl": "https://maps.google.com/?q=Culinary+Dropout+7135+E+Camelback+Rd+Scottsdale"
+      },
+      {
+        "id": "v-phx-2",
+        "name": "Lawn on D / Sports Bar Phoenix",
+        "neighborhood": "Downtown Phoenix",
+        "address": "398 S 1st St, Phoenix, AZ 85004",
+        "vibe": ["Outdoor", "Sports bar"],
+        "teamsSupported": ["🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Downtown+Phoenix+AZ"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-phx-1",
+        "name": "Arizona World Cup Watch Series",
+        "date": "2026-06-15",
+        "location": "Margaret T. Hance Park, Phoenix, AZ"
+      }
+    ]
+  },
+
+  "denver": {
+    "name": "Denver",
+    "state": "CO",
+    "slug": "denver",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-den-1",
+        "name": "Breckenridge Colorado Craft",
+        "neighborhood": "LoDo",
+        "address": "2220 Blake St, Denver, CO 80205",
+        "vibe": ["Brewery", "Outdoor patio"],
+        "teamsSupported": ["🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Breckenridge+Colorado+Craft+2220+Blake+St+Denver"
+      },
+      {
+        "id": "v-den-2",
+        "name": "My Brother's Bar",
+        "neighborhood": "Lower Highlands",
+        "address": "2376 15th St, Denver, CO 80202",
+        "vibe": ["Historic pub", "Neighborhood vibe"],
+        "teamsSupported": ["🇺🇸", "🏴󠁧󠁢󠁥󠁮󠁧󠁿"],
+        "googleMapsUrl": "https://maps.google.com/?q=My+Brother%27s+Bar+2376+15th+St+Denver"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-den-1",
+        "name": "Denver World Cup Watch Party",
+        "date": "2026-06-18",
+        "location": "Civic Center Park, Denver, CO"
+      }
+    ]
+  },
+
+  "las-vegas": {
+    "name": "Las Vegas",
+    "state": "NV",
+    "slug": "las-vegas",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-las-1",
+        "name": "Beerhaus at The Park",
+        "neighborhood": "The Strip",
+        "address": "3784 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "vibe": ["Beer Garden", "Outdoor", "Strip location"],
+        "teamsSupported": ["🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Beerhaus+3784+Las+Vegas+Blvd+S+Las+Vegas"
+      },
+      {
+        "id": "v-las-2",
+        "name": "Lagasse's Stadium",
+        "neighborhood": "The Palazzo",
+        "address": "3325 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "vibe": ["Sports bar", "Multiple screens", "Upscale"],
+        "teamsSupported": ["🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Lagasse%27s+Stadium+The+Palazzo+Las+Vegas"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-las-1",
+        "name": "Vegas World Cup Viewing Party",
+        "date": "2026-07-19",
+        "location": "T-Mobile Arena Fan Fest, Las Vegas, NV"
+      }
+    ]
+  },
+
+  "orlando": {
+    "name": "Orlando",
+    "state": "FL",
+    "slug": "orlando",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-orl-1",
+        "name": "Chillers Bar & Grill",
+        "neighborhood": "Downtown Orlando",
+        "address": "33 W Church St, Orlando, FL 32801",
+        "vibe": ["Bar", "Multiple screens"],
+        "teamsSupported": ["🇺🇸", "🇧🇷"],
+        "googleMapsUrl": "https://maps.google.com/?q=Chillers+Bar+33+W+Church+St+Orlando"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-orl-1",
+        "name": "Orlando Soccer Watch Party",
+        "date": "2026-06-14",
+        "location": "Lake Eola Park, Orlando, FL"
+      }
+    ]
+  },
+
+  "nashville": {
+    "name": "Nashville",
+    "state": "TN",
+    "slug": "nashville",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-nas-1",
+        "name": "The Cobra",
+        "neighborhood": "East Nashville",
+        "address": "2511 Gallatin Ave, Nashville, TN 37206",
+        "vibe": ["Bar", "Neighborhood vibe"],
+        "teamsSupported": ["🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Cobra+2511+Gallatin+Ave+Nashville"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-nas-1",
+        "name": "Nashville World Cup Viewing Party",
+        "date": "2026-06-22",
+        "location": "Nissan Stadium Lot, Nashville, TN"
+      }
+    ]
+  },
+
+  "new-orleans": {
+    "name": "New Orleans",
+    "state": "LA",
+    "slug": "new-orleans",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-nol-1",
+        "name": "Tracey's Original Irish Channel Bar",
+        "neighborhood": "Irish Channel",
+        "address": "2604 Magazine St, New Orleans, LA 70130",
+        "vibe": ["Irish Pub", "Classic NOLA"],
+        "teamsSupported": ["🇮🇪", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Tracey%27s+Irish+Channel+2604+Magazine+St+New+Orleans"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-nol-1",
+        "name": "NOLA World Cup Street Party",
+        "date": "2026-06-14",
+        "location": "Frenchmen Street, New Orleans, LA"
+      }
+    ]
+  },
+
+  "austin": {
+    "name": "Austin",
+    "state": "TX",
+    "slug": "austin",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-aus-1",
+        "name": "Shakespeare's Pub",
+        "neighborhood": "South Congress",
+        "address": "314 E 6th St, Austin, TX 78701",
+        "vibe": ["British Pub", "Soccer-focused"],
+        "teamsSupported": ["🏴󠁧󠁢󠁥󠁮󠁧󠁿", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Shakespeare%27s+Pub+314+E+6th+St+Austin"
+      },
+      {
+        "id": "v-aus-2",
+        "name": "Buzz Mill Coffee",
+        "neighborhood": "East Austin",
+        "address": "1505 Town Creek Dr, Austin, TX 78741",
+        "vibe": ["Bar & coffee", "Outdoor", "Neighborhood vibe"],
+        "teamsSupported": ["🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Buzz+Mill+1505+Town+Creek+Dr+Austin"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-aus-1",
+        "name": "Austin FC World Cup Watch Series",
+        "date": "2026-06-12",
+        "location": "Q2 Stadium, Austin, TX"
+      }
+    ]
+  },
+
+  "portland": {
+    "name": "Portland",
+    "state": "OR",
+    "slug": "portland",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-por-1",
+        "name": "Claudia's Sports Pub",
+        "neighborhood": "Northeast Portland",
+        "address": "8218 N Lombard St, Portland, OR 97203",
+        "vibe": ["Sports pub", "Soccer-focused"],
+        "teamsSupported": ["🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Claudia%27s+Sports+Pub+Portland+OR"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-por-1",
+        "name": "Portland Timbers Fan Watch Party",
+        "date": "2026-06-18",
+        "location": "Providence Park, Portland, OR"
+      }
+    ]
+  },
+
+  "minneapolis": {
+    "name": "Minneapolis",
+    "state": "MN",
+    "slug": "minneapolis",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-min-1",
+        "name": "Kieran's Irish Pub",
+        "neighborhood": "Downtown Minneapolis",
+        "address": "85 N 6th St, Minneapolis, MN 55403",
+        "vibe": ["Irish Pub", "Soccer-focused"],
+        "teamsSupported": ["🇮🇪", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Kieran%27s+Irish+Pub+85+N+6th+St+Minneapolis"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-min-1",
+        "name": "Minneapolis World Cup Outdoor Viewing",
+        "date": "2026-06-22",
+        "location": "U.S. Bank Stadium Plaza, Minneapolis, MN"
+      }
+    ]
+  },
+
+  "detroit": {
+    "name": "Detroit",
+    "state": "MI",
+    "slug": "detroit",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-det-1",
+        "name": "The Anchor Bar",
+        "neighborhood": "Midtown",
+        "address": "450 W Fort St, Detroit, MI 48226",
+        "vibe": ["Bar", "Multiple screens"],
+        "teamsSupported": ["🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Anchor+Bar+450+W+Fort+St+Detroit"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-det-1",
+        "name": "Detroit World Cup Watch Party",
+        "date": "2026-06-14",
+        "location": "Hart Plaza, Detroit, MI"
+      }
+    ]
+  },
+
+  "charlotte": {
+    "name": "Charlotte",
+    "state": "NC",
+    "slug": "charlotte",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-clt-1",
+        "name": "Brazwells Premium Pub",
+        "neighborhood": "South End",
+        "address": "1801 Scott Ave, Charlotte, NC 28203",
+        "vibe": ["Bar", "Soccer-focused"],
+        "teamsSupported": ["🇺🇸", "🏴󠁧󠁢󠁥󠁮󠁧󠁿"],
+        "googleMapsUrl": "https://maps.google.com/?q=Brazwells+Premium+Pub+Charlotte+NC"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-clt-1",
+        "name": "Charlotte FC World Cup Watch Party",
+        "date": "2026-06-18",
+        "location": "Bank of America Stadium, Charlotte, NC"
+      }
+    ]
+  },
+
+  "tampa": {
+    "name": "Tampa",
+    "state": "FL",
+    "slug": "tampa",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-tam-1",
+        "name": "MacDinton's Irish Pub",
+        "neighborhood": "South Tampa",
+        "address": "405 S Howard Ave, Tampa, FL 33606",
+        "vibe": ["Irish Pub", "Soccer-focused"],
+        "teamsSupported": ["🇮🇪", "🇺🇸", "🏴󠁧󠁢󠁥󠁮󠁧󠁿"],
+        "googleMapsUrl": "https://maps.google.com/?q=MacDinton%27s+Irish+Pub+405+S+Howard+Ave+Tampa"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-tam-1",
+        "name": "Tampa World Cup Watch Party",
+        "date": "2026-06-20",
+        "location": "Curtis Hixon Waterfront Park, Tampa, FL"
+      }
+    ]
+  },
+
+  "san-diego": {
+    "name": "San Diego",
+    "state": "CA",
+    "slug": "san-diego",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-snd-1",
+        "name": "Shakespeare Pub & Grille",
+        "neighborhood": "Mission Hills",
+        "address": "3701 India St, San Diego, CA 92103",
+        "vibe": ["British Pub", "Soccer-focused"],
+        "teamsSupported": ["🏴󠁧󠁢󠁥󠁮󠁧󠁿", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Shakespeare+Pub+3701+India+St+San+Diego"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-snd-1",
+        "name": "San Diego World Cup Watch Party",
+        "date": "2026-06-22",
+        "location": "Petco Park, San Diego, CA"
+      }
+    ]
+  },
+
+  "salt-lake-city": {
+    "name": "Salt Lake City",
+    "state": "UT",
+    "slug": "salt-lake-city",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-slc-1",
+        "name": "The Urban Lounge",
+        "neighborhood": "Downtown SLC",
+        "address": "241 S 500 E, Salt Lake City, UT 84102",
+        "vibe": ["Bar", "Eclectic"],
+        "teamsSupported": ["🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Urban+Lounge+241+S+500+E+Salt+Lake+City"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-slc-1",
+        "name": "RSL World Cup Watch Party",
+        "date": "2026-06-18",
+        "location": "America First Field, Sandy, UT"
+      }
+    ]
+  },
+
+  "raleigh": {
+    "name": "Raleigh",
+    "state": "NC",
+    "slug": "raleigh",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-ral-1",
+        "name": "Whiskey Kitchen",
+        "neighborhood": "Downtown Raleigh",
+        "address": "201 W Martin St, Raleigh, NC 27601",
+        "vibe": ["Bar", "Multiple screens"],
+        "teamsSupported": ["🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Whiskey+Kitchen+201+W+Martin+St+Raleigh"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-ral-1",
+        "name": "Raleigh World Cup Viewing Party",
+        "date": "2026-06-22",
+        "location": "Moore Square, Raleigh, NC"
+      }
+    ]
+  },
+
+  "pittsburgh": {
+    "name": "Pittsburgh",
+    "state": "PA",
+    "slug": "pittsburgh",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-pit-1",
+        "name": "Mullany's Harp & Fiddle",
+        "neighborhood": "Strip District",
+        "address": "2329 Penn Ave, Pittsburgh, PA 15222",
+        "vibe": ["Irish Pub", "Soccer-focused"],
+        "teamsSupported": ["🇮🇪", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=Mullany%27s+Harp+and+Fiddle+2329+Penn+Ave+Pittsburgh"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-pit-1",
+        "name": "Pittsburgh World Cup Watch Party",
+        "date": "2026-06-14",
+        "location": "Point State Park, Pittsburgh, PA"
+      }
+    ]
+  },
+
+  "st-louis": {
+    "name": "St. Louis",
+    "state": "MO",
+    "slug": "st-louis",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-stl-1",
+        "name": "Dressel's Pub",
+        "neighborhood": "Central West End",
+        "address": "419 N Euclid Ave, St. Louis, MO 63108",
+        "vibe": ["Pub", "Soccer-focused"],
+        "teamsSupported": ["🇺🇸", "🏴󠁧󠁢󠁥󠁮󠁧󠁿"],
+        "googleMapsUrl": "https://maps.google.com/?q=Dressel%27s+Pub+419+N+Euclid+Ave+St+Louis"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-stl-1",
+        "name": "St. Louis SC World Cup Watch Party",
+        "date": "2026-06-14",
+        "location": "CITYPARK, St. Louis, MO"
+      }
+    ]
+  },
+
+  "memphis": {
+    "name": "Memphis",
+    "state": "TN",
+    "slug": "memphis",
+    "isHostCity": false,
+    "fanZones": [],
+    "venues": [
+      {
+        "id": "v-mem-1",
+        "name": "The Brass Door",
+        "neighborhood": "Downtown Memphis",
+        "address": "152 Madison Ave, Memphis, TN 38103",
+        "vibe": ["Irish Pub", "Neighborhood vibe"],
+        "teamsSupported": ["🇮🇪", "🇺🇸"],
+        "googleMapsUrl": "https://maps.google.com/?q=The+Brass+Door+152+Madison+Ave+Memphis"
+      }
+    ],
+    "events": [
+      {
+        "id": "ev-mem-1",
+        "name": "Memphis World Cup Watch Party",
+        "date": "2026-06-18",
+        "location": "Tom Lee Park, Memphis, TN"
+      }
+    ]
+  }
+}
